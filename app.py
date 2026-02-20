@@ -75,4 +75,4 @@ if st.button("🔍 Analyze Sentiment", type="primary"):
 
 # Footer
 st.markdown("---")
-st.caption("Built with ❤️ using Streamlit and Scikit-learn")
+st.caption("Built with ❤️ Natural Language Processing")
