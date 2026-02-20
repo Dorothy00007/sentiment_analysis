@@ -6,7 +6,7 @@ import pandas as pd
 
 # Page setup
 st.set_page_config(page_title="Sentiment Analyzer", page_icon="😊", layout="centered")
-st.title("😊 Simple Sentiment Analysis")
+st.title("😊 Sentiment Analysis")
 st.write("Enter text to analyze its sentiment (Positive/Negative/Neutral)")
 
 # Try to load model
